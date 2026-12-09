@@ -7,7 +7,6 @@
 *.csv
 *.bat
 ~$*
-quiz-history.json
 quiz-history.json.tmp
 .DS_Store
 Thumbs.db
