@@ -1,0 +1,13 @@
+# Bỏ qua tài liệu gốc nặng, file nén, file tạm và dữ liệu lịch sử cá nhân
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.zip
+*.csv
+*.bat
+~$*
+quiz-history.json
+quiz-history.json.tmp
+.DS_Store
+Thumbs.db
